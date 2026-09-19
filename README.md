@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Levi Protas
 
-<!--
-**lprotas/lprotas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Oregon State University with interests in software development, cybersecurity, artificial intelligence, and automation.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* JavaScript
+* Flask
+* Node.js / Express
+* MySQL / MariaDB
+* MongoDB
+* Docker
+* Git / GitHub
+* Wireshark
+
+## Areas of Interest
+
+* Software Engineering
+* Cybersecurity
+* Artificial Intelligence
+* Automation
+* Open Source Development
+
+## Projects
+
+I'm currently building and refining projects involving software development, networking, security, databases, and automation.
+
+## Currently Working On
+
+I'm completing my B.S. in Computer Science at Oregon State University and exploring open-source development, cybersecurity, AI, and practical automation projects.
