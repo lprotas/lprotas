@@ -1,6 +1,6 @@
 # Hi, I'm Levi Protas
 
-I'm a Computer Science student at Oregon State University with interests in software development, cybersecurity, artificial intelligence, and automation.
+I'm a Computer Scientist with interests in software development, cybersecurity, artificial intelligence, and automation.
 
 ## Technical Skills
 
